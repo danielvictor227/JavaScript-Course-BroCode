@@ -1,4 +1,5 @@
-/* Async / Await = Async = makes a function return a promise
+/* Async / Await 
+Async = makes a function return a promise
 await = makes an async function wait for a promise
 
 Allows you rite asynchronous code in a synchoronous manner
